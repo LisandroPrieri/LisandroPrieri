@@ -2,7 +2,8 @@
 I'm a software engineer in training, currently finishing my studies at Codam Coding College.
 ## **My latest project: Transcendence**  
 A full-stack web app for playing Gomoku (five in a row) live against other people, built in a team of five.
-It has a NestJS backend, a React frontend and a PostgreSQL database, with real-time play over Socket.IO, matchmaking, reconnection after a disconnect, spectating, friends and private chat. I was the team's product owner and built the game, both backend and frontend.
+It has a NestJS backend, a React frontend and a PostgreSQL database, with real-time play over Socket.IO, matchmaking, reconnection after a disconnect, spectating, friends and private chat.
+I was the team's product owner and built the game, both backend and frontend and designed the database tables.
 ## You can take a look at my Codam projects below:
 <p float="left">
   <a href="https://github.com/ASprintNotAMarathon/Transcendence"><img src="https://github.com/LisandroPrieri/LisandroPrieri/blob/main/Badges/ft_transcendencen.png" width="150" /></a>
